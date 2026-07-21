@@ -8,8 +8,6 @@
 
 🌱 Currently learning Python, DSA , AI/ML , LANGCHAIN WITH HUGGINFACE , JAVA
 
-lines=Full+Stack+Developer+💻;MERN+Stack+Developer+🚀;AI+%26+ML+Enthusiast+🤖;Building+HireVerse+🚀
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sneha-gupta-515b143a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 
 [![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:snehagupta5004@gmail.com)
