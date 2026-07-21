@@ -1,4 +1,4 @@
-# Hi 👋, I'm Sneha Gupta
+# Hi , I'm Sneha Gupta
 
 🎓 B.Tech CSE Student
 
