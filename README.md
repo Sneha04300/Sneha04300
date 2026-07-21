@@ -8,7 +8,7 @@
 
 🌱 Currently learning Python, DSA , AI/ML , LANGCHAIN WITH HUGGINFACE , JAVA
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=The+five+boxing+wizards+jump+quickly)](https://git.io/typing-svg)
+lines=Full+Stack+Developer+💻;MERN+Stack+Developer+🚀;AI+%26+ML+Enthusiast+🤖;Building+HireVerse+🚀
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sneha-gupta-515b143a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 
